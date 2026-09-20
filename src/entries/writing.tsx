@@ -491,9 +491,9 @@ What I spend 2024/25 collaging onto canvas I now paint. The poems are oil. <br>
 As a result, the new work is slowly coming to fruition.
 <br><br>
 This one, "7. SO" is a transcription of 6 sonnets (2 of which are double-sonnets) and then my edits and annotations. <br>
-${image(img91926_1.default, '80%')}<br><br>
-${image(img91926_2.default, '80%')}<br><br>
-${image(img91926_3.default, '80%')}<br><br>
+${image(img91926_1.default, '100%')}<br><br>
+${image(img91926_2.default, '100%')}<br><br>
+${image(img91926_3.default, '100%')}<br><br>
 (oil on linen, 53 x 33 inches) 
 <br><br>
 & more on the way....... 
