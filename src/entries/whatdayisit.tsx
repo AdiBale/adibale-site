@@ -1,4 +1,4 @@
-import { post91923, post10423, post111323, post041224, post062124, post071724, post90324, post1024, post020224, post032625, post91025, post91225, post92525, post100725, post101325, post102825, post11926, post21426, post32606, post52226, post61626, post70126, post81726 } from './writing';
+import { post91923, post10423, post111323, post041224, post062124, post071724, post90324, post1024, post020224, post032625, post91025, post91225, post92525, post100725, post101325, post102825, post11926, post21426, post32606, post52226, post61626, post70126, post81726, post91926 } from './writing';
 
 const postsData = {
   posts: [
@@ -93,6 +93,10 @@ const postsData = {
     {
       "date": 81726,
       "post": post81726,
+    },
+   {
+      "date": 91926,
+      "post": post91926,
     }
   ]
 }

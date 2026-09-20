@@ -30,6 +30,10 @@ import * as img11926_4 from '../images/img11926_4.jpeg';
 import * as img5023 from '../images/img5023.jpeg';
 import * as img101325 from '../images/img101325.jpg';
 import * as img81726 from '../images/FourSeasons.jpg'
+import * as img91926_1 from '../images/img91926_1.jpg';
+import * as img91926_2 from '../images/img91926_2.jpg';
+import * as img91926_3 from '../images/img91926_3.jpg';
+
 /*This is the image block
 When you want to add an image, paste in ${image(<IMAGE>.default, 400, 350)}
 
@@ -477,4 +481,20 @@ First time, summer edition(!) and excited to host & hang out (at DDDD again). <b
 here's the ad: <br>
 "Four Seasons reading series at DDDD is a platform for poetry in its myriad forms by artists in theirs. The performers are made up of those interdisciplinary writers whose practices transgress disciplines/mediums, and may be known for one thing more than another. At Four Seasons, they are invited to express that other thing."<br><br>
 ${image(img81726.default, '80%')}
+`;
+
+export const post91926 = `
+September :: ( in a place where the crickets are so horny and abundant that their chirps are harmonizing in the air around us and enmeshing throughout the island a full blown ringing like a tripped alarm non-stop) :: 2026
+<br><br>
+Production has been slow. This is not a sudden realization. <br>
+What I spend 2024/25 collaging onto canvas I now paint. The poems are oil. <br>
+As a result, the new work is slowly coming to fruition.
+<br><br>
+This one, "7. SO" is a transcription of 6 sonnets (2 of which are double-sonnets) and then my edits and annotations. <br>
+${image(img91926_1.default, '80%')}<br><br>
+${image(img91926_2.default, '80%')}<br><br>
+${image(img91926_3.default, '80%')}<br><br>
+(oil on linen, 53 x 33 inches) 
+<br><br>
+& more on the way....... 
 `;
