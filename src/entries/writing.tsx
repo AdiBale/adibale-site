@@ -33,6 +33,7 @@ import * as img81726 from '../images/FourSeasons.jpg'
 import * as img91926_1 from '../images/img91926_1.jpg';
 import * as img91926_2 from '../images/img91926_2.jpg';
 import * as img91926_3 from '../images/img91926_3.jpg';
+import * as img110326 from '../images/img110326.jpg';
 
 /*This is the image block
 When you want to add an image, paste in ${image(<IMAGE>.default, 400, 350)}
@@ -490,11 +491,21 @@ Production has been slow. This is not a sudden realization. <br>
 What I spend 2024/25 collaging onto canvas I now paint. The poems are oil. <br>
 As a result, the new work is slowly coming to fruition.
 <br><br>
-This one, "7. SO" is a transcription of 6 sonnets (2 of which are double-sonnets) and then my edits and annotations. <br>
+This one, "7. SO" is a transcription of 6 sonnets (2 of which are double-sonnets) and then my edits and annotations. <br><br>
 ${image(img91926_1.default, '100%')}<br><br>
 ${image(img91926_2.default, '100%')}<br><br>
 ${image(img91926_3.default, '100%')}<br><br>
 (oil on linen, 53 x 33 inches) 
 <br><br>
 & more on the way....... 
+`;
+
+export const post110326 = `
+~~tuesday, November 3rd, 2026~~
+<br><br>
+upcoming @ D.D.D.D. : autumn installment of the Four Seasons reading series! :
+<br><br>
+${image(img110326.default, '100%')}<br><br>
+In a beautiful "place!"<br>
+(place, lace, chase, base, mace, grace, case, face, pace, ace, erase, embrace, brace, trace, space, lactase.... )...
 `;
