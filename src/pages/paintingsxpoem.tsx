@@ -1,7 +1,5 @@
 import React, { useState } from 'react';
-import './paintingsxpoem.css'; // Make sure to create this CSS file for styling
-import * as painting from '../images/poemforJack.jpg'; // Replace with your image path
-import * as poem from '../images/natureIsDigital.jpg';
+import '../css/paintingsxpoem.css'; // Make sure to create this CSS file for styling
 
 const LENS_SIZE = 200;
 const ZOOM = 4;
@@ -38,7 +36,7 @@ const PaintingsXPoem: React.FC = () => {
             <a className="backButton" href="/"> {`< Back`} </a>
             <div className="image-container" style={{ position: 'relative' }}>
                 <img
-                    src={painting.default}
+                    src="https://res.cloudinary.com/dgjci1qri/image/upload/v1795903742/poemforJack_upgz9s.jpg"
                     alt="Artwork"
                     onMouseMove={handleMouseMove}
                     onMouseLeave={() => setLens(null)}
