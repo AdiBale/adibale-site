@@ -1,0 +1,49 @@
+/* paintingsxpoem.css */
+
+/* General styles for the paintings and poem section */
+.page-container {
+    display: flex;
+    flex-direction: column;
+    max-width: 100vw;
+    margin: 20px;
+}
+
+.image-container {
+    align-items: center;
+    justify-content: center;
+}
+.poem-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 20px;
+    text-align: center;
+}
+.image-container img{
+    max-width: 100%;
+}
+
+.poem-container img{
+    max-width: 50%;
+}
+
+.backButton {
+    margin-bottom: 20px;
+    font-size: 1rem;
+    font-family: "Lora", Georgia, serif;
+    text-decoration: none;
+    color: #e48e1b;
+    border: 1px solid #e48e1b;
+    border-radius: 50%;
+    padding: 5px 10px;
+    width: fit-content;
+
+  &:hover{
+    background-color: #e48e1b;
+    color: #fff;
+  }
+}
+.caption {
+    line-height: 1.4;
+    font-size: 1rem;
+}
