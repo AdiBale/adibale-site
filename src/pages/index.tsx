@@ -2,9 +2,7 @@ import * as React from "react"
 import type { HeadFC, PageProps } from "gatsby"
 import postsData from '../entries/whatdayisit'
 import { useState, useEffect, useLayoutEffect, useRef } from "react"
-// import "../css/lora.css"
 import styled, { keyframes, css } from "styled-components";
-import * as bgpaper from '../images/bgpaper.png';
 
 const PLUM = "#e48e1b";
 const NAV_OFFSET = 72; // sticky nav height: 8px + 40px strip, with room for the book's label underneath
