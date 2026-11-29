@@ -143,6 +143,9 @@ const BookButton = styled.button`
   white-space: nowrap;
   cursor: grab;
   pointer-events: auto;
+  touch-action: pan-y;
+  user-select: none;
+  -webkit-user-select: none;
 
   .book-page {
     opacity: 0;                    /* with no animation (reduced motion) this is just the static book */
@@ -477,16 +480,14 @@ const IndexPage: React.FC<PageProps> = () => {
     return () => clearTimeout(t);
   }, []);
 
-  /////
 
   const onPointerDown = (e: React.PointerEvent) => {
     if (e.pointerType === "mouse" && e.button !== 0) return;
     dragRef.current = { x0: e.clientX, i0: index, moved: false };
-    setWarm(true);
     didDrag.current = false;
   };
 
-  const onPointerMove = (e: React.PointerEvent<HTMLDivElement>) => {
+  const onPointerMove = (e: React.PointerEvent<HTMLElement>) => {
     const d = dragRef.current;
     if (!d) return;
     const dx = e.clientX - d.x0;
@@ -495,6 +496,7 @@ const IndexPage: React.FC<PageProps> = () => {
       d.moved = true;
       didDrag.current = true;
       e.currentTarget.setPointerCapture(e.pointerId);
+      setPinned(true);
       setDragging(true);
     }
     const pos = clamp(d.i0 + dx / BOX);        // drag right = later posts, like a slider
@@ -669,6 +671,10 @@ const IndexPage: React.FC<PageProps> = () => {
             ref={navRef}
             data-open={pinned || dragging}
             onPointerEnter={() => setWarm(true)}
+            onPointerDown={onPointerDown}
+            onPointerMove={onPointerMove}
+            onPointerUp={endDrag}
+            onPointerCancel={endDrag}
           >
             <BookButton type="button" aria-expanded={pinned} onClick={() => setPinned(p => !p)}>
               <BookIcon />
@@ -681,10 +687,6 @@ const IndexPage: React.FC<PageProps> = () => {
               aria-label="Journal entries"
               data-dragging={dragging}
               style={{ "--fade-l": `${fadeL}%`, "--fade-r": `${fadeR}%` } as React.CSSProperties}
-              onPointerDown={onPointerDown}
-              onPointerMove={onPointerMove}
-              onPointerUp={endDrag}
-              onPointerCancel={endDrag}
               onKeyDown={onKeyDown}
             >
               <Reel style={{ transform: `translateX(${-(cam - c) * BOX}px)`, transition: settle }}>
