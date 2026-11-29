@@ -482,6 +482,7 @@ const IndexPage: React.FC<PageProps> = () => {
   const onPointerDown = (e: React.PointerEvent) => {
     if (e.pointerType === "mouse" && e.button !== 0) return;
     dragRef.current = { x0: e.clientX, i0: index, moved: false };
+    setWarm(true);
     didDrag.current = false;
   };
 
