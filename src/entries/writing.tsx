@@ -34,7 +34,7 @@ import * as img91926_1 from '../images/img91926_1.jpg';
 import * as img91926_2 from '../images/img91926_2.jpg';
 import * as img91926_3 from '../images/img91926_3.jpg';
 import * as img110326 from '../images/img110326.jpg';
-
+import * as img113026 from '../images/img113026.png';
 /*This is the image block
 When you want to add an image, paste in ${image(<IMAGE>.default, 400, 350)}
 
@@ -508,4 +508,31 @@ upcoming @ D.D.D.D. : autumn installment of the Four Seasons reading series! :
 ${image(img110326.default, '100%')}<br><br>
 In a beautiful "place!"<br>
 (place, lace, chase, base, mace, grace, case, face, pace, ace, erase, embrace, brace, trace, space, lactase.... )...
+`;
+
+export const post113026 = `
+~~ nov. 30, a Monday night ~~<br>
+half-in/half-out of words: started and lost in 3 books where am I, can't read.
+<br><br>
+I am lucky though-- Lucía (Hinojosa Gaxiola) invited me to read with a delegation of poets representing diSONARE to participate in "Global Reading : for freedom of expression and in solidarity with Palestine," a 24 hr YouTube broadcast of poets from all over the world. Leading up to it, and dwelling on what to read, whether Spanish or English, whether mine or somebody else's poems, I trawled my own documents, and came face to face with everything in a state mid-way, or mid-nowhere. All recent poems in the process of becoming poems. Non object, or like a finished painting, respected for its new place, left alone. I have no new poems to simply leave alone. I have literally dozens of pages of documents where it all resides, unfinished. Unfinished and repeated and copied and muted and varied and gapped and itinerant. Any version of finish seems to be realized via painting. Sonnets I don't recognize as sonnets, yet then I paint and the sonnet is uniquely formed, away from the immateriality of a google document where it would otherwise reside. <br>
+ ie. from my notes: <br>
+"night soccer" / "night soccer" / <br>
+"you being;" / "you carrots" / <br>
+my carrots / Ionian Sea / <br>
+Ionian Sea / "translucent blue" / <br>
+day-to-day / "translucent blue" / <br>
+"so there orgies" / height eyes / <br>
+blue 5 / white 11 / weight /....
+<br><br>
+so if I title it, it's an object now? <br>
+a teenage boy, leave me alone, says poem. Not poem,
+<br><br>
+* 
+<br><br>
+key words recently: : "murmuration" :  "C"  : "slippage" : "fuck-it" : "white" : "cellular" : "shy" : "aphasia"* : "permission" : "Ubu" : (not even kidding about these!) 
+<br><br>
+*In Kaela Mei-Chee Chambers' studio I learned about Western Aphasia Battery and her counter-project, "Eastern Aphasia Caress. We discussed words as they appear/disappear, establishing perameters, the legal system and socializing. Kaela helped me coil-bind a book. And what are we asked on visits? what comments come back up, what pushback?
+<br><br>
+* <br>
+${image(img113026.default, '100%')}<br><br>
 `;
